@@ -81,7 +81,7 @@ Route::group(['prefix' => 'admin'], function () {
 
 
         // form creation
-        Route::get('/create-briefs', [ViewsController::class, 'createBriefForms'])->name('admin.create-briefs.get');
+        // Route::get('/create-briefs', [ViewsController::class, 'createBriefForms'])->name('admin.create-briefs.get');
         Route::post('/admin/forms/store', [ViewsController::class, 'store'])
             ->name('admin.forms.store');
 
